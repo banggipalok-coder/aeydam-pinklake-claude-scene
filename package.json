@@ -1,0 +1,1 @@
+{"name":"pink-lake","version":"1.0.0","private":true,"type":"module","scripts":{"cek":"node check.mjs","render":"node render.mjs frames 0-1988"},"dependencies":{"playwright":"1.63.0"}}
